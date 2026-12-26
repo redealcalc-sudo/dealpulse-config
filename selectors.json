@@ -1,0 +1,28 @@
+{
+  "zillow": {
+    "root": ["#search-detail-lightbox", ".ds-data-view-list", "main"],
+    "price": ["[data-testid=\"price\"] span", "[data-testid=\"price\"]", ".ds-summary-row span"],
+    "address": ["[data-testid=\"bdp-property-address\"] h1", "[data-testid=\"home-details-chip-container\"] h1", ".ds-address-container h1", "h1"],
+    "rent": ["[data-testid=\"rent-zestimate\"]"],
+    "rentPattern": ["Rent Zestimate®?[^$]{0,40}\\$([\\d,]+)"],
+    "taxPattern": ["Annual tax amount:?\\s*\\$([\\d,]+)"],
+    "hoaPattern": ["\\$([\\d,]+)\\s*(?:/mo|monthly)\\s*HOA", "HOA(?: fees?| dues)?:?\\s*\\$([\\d,]+)\\s*(?:/mo|monthly|per month)"]
+  },
+  "redfin": {
+    "root": ["main", "#content"],
+    "price": ["[data-rf-test-id=\"abp-price\"] .statsValue", "[data-rf-test-id=\"abp-price\"] div", ".price-section .price"],
+    "address": ["h1.full-address", "[data-rf-test-id=\"abp-streetLine\"]", ".street-address", "h1"],
+    "rent": ["[data-rf-test-id=\"rental-estimate-price\"]"],
+    "rentPattern": ["Rental estimate[^$]{0,60}\\$([\\d,]+)"],
+    "taxPattern": ["Annual tax amount:?\\s*\\$([\\d,]+)"],
+    "hoaPattern": ["HOA dues:?\\s*\\$([\\d,]+)", "\\$([\\d,]+)\\s*/mo(?:nth)?\\s*HOA"]
+  },
+  "realtor": {
+    "root": ["main"],
+    "price": ["[data-testid=\"ldp-list-price\"]", "[data-testid=\"list-price\"]"],
+    "address": ["[data-testid=\"ldp-address\"] h1", "[data-testid=\"address-line-ldp\"] h1", "h1"],
+    "rentPattern": ["(?:estimated rent|rent estimate)[^$]{0,40}\\$([\\d,]+)"],
+    "taxPattern": ["Annual tax amount:?\\s*\\$([\\d,]+)"],
+    "hoaPattern": ["\\$([\\d,]+)\\s*(?:/mo|monthly)\\s*HOA", "HOA(?: fees?)?:?\\s*\\$([\\d,]+)\\s*(?:/mo|monthly)"]
+  }
+}
